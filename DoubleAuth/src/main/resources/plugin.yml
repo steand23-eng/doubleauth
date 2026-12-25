@@ -1,0 +1,9 @@
+name: DoubleAuth
+main: ru.you.doubleauth.DoubleAuth
+version: 1.0
+api-version: 1.16
+author: You
+commands:
+  auth:
+    description: Двухэтапная аутентификация
+    usage: /auth <login|set|change|reload>

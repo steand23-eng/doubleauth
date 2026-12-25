@@ -1,0 +1,36 @@
+min-code-length: 4
+max-attempts: 3
+
+# Сколько секунд даётся на ввод кода после входа
+login-timeout: 60
+
+# Пауза тайтла в тиках: fade-in, показ, fade-out (20 тиков = 1 секунда)
+title:
+  fade-in: 10
+  stay: 60
+  fade-out: 10
+
+messages:
+  enter-code: "&a» &fВход: &e/auth login <код>"
+  register-first: "&a» &fПридумайте код: &e/auth set <код>"
+  confirm: "&a» &fПовторите код ещё раз: &e/auth set <код>"
+  not-match: "&cКоды не совпадают! Придумайте заново: &e/auth set <код>"
+  usage: "&c/auth login <код> &7| &c/auth set <код> &7| &c/auth change <старый> <новый>"
+  already-set: "&cКод уже установлен. Меняйте через &e/auth change"
+  already-auth: "&aВы уже вошли. &7Приятной игры!"
+  need-login: "&cСначала войдите: &e/auth login <код>"
+  too-short: "&cКод короче &e%min% &cсимволов!"
+  registered: "&aКод сохранён! &fПри каждом входе вводите: &e/auth login <код>"
+  welcome: "&a&l✔ Код верный. Добро пожаловать!"
+  wrong-code: "&cНеверный код! Осталось попыток: &e%left%"
+  kicked: "&cСлишком много неверных попыток"
+  timeout: "&cВы не ввели код за &e%sec% сек. Заходите и попробуйте снова"
+  changed: "&aКод изменён!"
+  no-perm: "&cНедостаточно прав."
+  reloaded: "&aКонфиг перезагружен."
+  title-code: "&a&lВВЕДИТЕ КОД"
+  subtitle-code: "&f/auth login <код>"
+  title-register: "&a&lПРИДУМАЙТЕ КОД"
+  subtitle-register: "&f/auth set <код>"
+  title-wrong: "&c&lНЕВЕРНЫЙ КОД"
+  subtitle-wrong: "&7Осталось попыток: &e%left%"

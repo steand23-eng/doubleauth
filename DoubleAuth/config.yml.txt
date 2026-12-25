@@ -1,0 +1,15 @@
+# Пауза тайтла в тиках: fade-in, показ, fade-out (20 тиков = 1 секунда)
+title:
+  fade-in: 10
+  stay: 60
+  fade-out: 10
+
+messages:
+  # ... все прежние сообщения остаются ...
+
+  title-code: "&a&lВВЕДИТЕ КОД"
+  subtitle-code: "&f/auth login <код>"
+  title-register: "&a&lПРИДУМАЙТЕ КОД"
+  subtitle-register: "&f/auth set <код>"
+  title-wrong: "&c&lНЕВЕРНЫЙ КОД"
+  subtitle-wrong: "&7Осталось попыток: &e%left%"
